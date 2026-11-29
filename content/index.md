@@ -27,7 +27,7 @@ title: ChenFan 的研究笔记
 
 ## 最近更新
 
-- 2026-11-28 · [[40 每日报告/汇总|AI 每日精选 · 30 篇论文 · 4 条资讯]]
+- 2026-11-29 · [[40 每日报告/汇总|AI 每日精选 · 16 篇论文 · 3 条资讯]]
 - 2026-11-27 · [[10 论文笔记/Test-Time Training/Consolidating Reasoning with Test-Time Training|Consolidating Reasoning with Test-Time Training]]
 - 2026-11-27 · [[30 方法卡片/相邻解配对自蒸馏|相邻解配对自蒸馏]]
 - 2026-11-27 · [[10 论文笔记/Test-Time Training/Beyond Self-Consistency - Recursive Self-Improvement at Test Time|Beyond Self-Consistency - Recursive Self-Improvement at Test Time]]
