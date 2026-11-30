@@ -28,9 +28,9 @@ title: ChenFan 的研究笔记
 ## 最近更新
 
 - 2026-11-30 · [[40 每日报告/汇总|AI 每日精选 · 30 篇论文 · 6 条资讯]]
+- 2026-12-01 · [[10 论文笔记/Test-Time Training/End-to-End Test-Time Training for Long Context|End-to-End Test-Time Training for Long Context]]
 - 2026-12-01 · [[30 方法卡片/块内并行块间递推|块内并行块间递推]]
 - 2026-12-01 · [[30 方法卡片/分块同步的测试时训练|分块同步的测试时训练]]
-- 2026-12-01 · [[10 论文笔记/Test-Time Training/End-to-End Test-Time Training for Long Context|End-to-End Test-Time Training for Long Context]]
 - 2026-11-29 · [[50 研究提案/DoC-TTT - 流式前提下的事后重加权写入|DoC-TTT - 流式前提下的事后重加权写入]]
 - 2026-11-29 · [[10 论文笔记/Test-Time Training/Test-Time Training with Next-Token Prediction|Test-Time Training with Next-Token Prediction]]
 - 2026-11-29 · [[30 方法卡片/现有层权重作快权重|现有层权重作快权重]]
