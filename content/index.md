@@ -27,7 +27,8 @@ title: ChenFan 的研究笔记
 
 ## 最近更新
 
-- 2026-11-29 · [[40 每日报告/汇总|AI 每日精选 · 16 篇论文 · 3 条资讯]]
+- 2026-11-30 · [[40 每日报告/汇总|AI 每日精选 · 30 篇论文 · 6 条资讯]]
+- 2026-11-29 · [[50 研究提案/DoC-TTT - 流式前提下的事后重加权写入|DoC-TTT - 流式前提下的事后重加权写入]]
 - 2026-11-29 · [[10 论文笔记/Test-Time Training/Test-Time Training with Next-Token Prediction|Test-Time Training with Next-Token Prediction]]
 - 2026-11-29 · [[30 方法卡片/现有层权重作快权重|现有层权重作快权重]]
 - 2026-11-29 · [[30 方法卡片/白化岭回归的一次性写入|白化岭回归的一次性写入]]
@@ -38,7 +39,6 @@ title: ChenFan 的研究笔记
 - 2026-11-29 · [[30 方法卡片/大块快速权重更新|大块快速权重更新]]
 - 2026-11-29 · [[10 论文笔记/Test-Time Training/Test-Time Training Done Right|Test-Time Training Done Right]]
 - 2026-11-27 · [[10 论文笔记/Test-Time Training/Consolidating Reasoning with Test-Time Training|Consolidating Reasoning with Test-Time Training]]
-- 2026-11-27 · [[30 方法卡片/相邻解配对自蒸馏|相邻解配对自蒸馏]]
 
 ## 关于这个站点
 
