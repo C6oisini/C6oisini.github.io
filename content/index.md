@@ -27,7 +27,7 @@ title: ChenFan 的研究笔记
 
 ## 最近更新
 
-- 2026-12-02 · [[40 每日报告/汇总|AI 每日精选 · 30 篇论文 · 16 条资讯]]
+- 2026-12-03 · [[40 每日报告/汇总|AI 每日精选 · 30 篇论文 · 16 条资讯]]
 - 2026-12-01 · [[10 论文笔记/Test-Time Training/End-to-End Test-Time Training for Long Context|End-to-End Test-Time Training for Long Context]]
 - 2026-12-01 · [[30 方法卡片/块内并行块间递推|块内并行块间递推]]
 - 2026-12-01 · [[30 方法卡片/分块同步的测试时训练|分块同步的测试时训练]]
