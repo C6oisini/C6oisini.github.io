@@ -272,7 +272,7 @@ $$
 - **没有 KL 惩罚，也没有熵奖励**：KL 系数和熵系数都设为 0。策略可以离旧策略很远，靠 NTP 项兜底。
 - **熵平滑核 $w$ 原文未给**：正文只说用一维平均池化，Table E.1 没有列 $w$ 的值。
 - **TTT 的更新步数和参数范围原文未给**：给了学习率、batch 和 $\lambda_{\mathrm{RL}}$，没说更新哪些参数、更新几步、每条 prompt 要多久。这是复现空白。
-- **rollout 很贵**：ReFINE 每一步比 SFT 慢 11 倍（DeltaNet-1.3B）到 23 倍（LaCT-760M）。原因之一是每个截断前缀都要重新前向一遍；vLLM/veRL 还不支持快权重模型的 rollout 生成。
+- **rollout 很贵**：ReFINE 每一步的耗时是 SFT 的 11 倍（DeltaNet-1.3B）到 23 倍（LaCT-760M）。原因是每个截断前缀都要重新前向一遍；vLLM/veRL 还不支持快权重模型的 rollout。
 - **代码**：https://github.com/princetonvisualai/ReFINE
 
 ## 5. 实验结果
@@ -281,7 +281,7 @@ $$
 
 - **数据集与切分**：mid-training 用 Long-Data-Collections 的 200M token 子集，1 个 epoch；这个语料是 LaCT 的预训练数据，共 68.8B token。评测用 RULER NIAH 的 4K/8K/16K 三档，每档 500 题；Booksum 验证集 9,600 条，测 NTP accuracy 和 CE loss。post-training 用 RULER 合成的 SQuADQA 和 HotpotQA，各 1,600 条训练、200 条测试。LongBench 取 12 个英文子任务，过滤到不超过 16K token，去掉 MuSiQue 和 GovReport，因为它们在 16K 以下不足 20 条。
 - **骨干模型**：LaCT-760M 和 DeltaNet-1.3B，都是预训练好的快权重模型，没有先做指令微调；附录把 mid-training 扩到 DeltaNet-2.7B。LaCT 更新快权重参数，DeltaNet 冻结参数、只更新可并行扫描的记忆状态。
-- **训练预算**：mid/post-training 用 8 张 L40，TTT 用 4 张 L40；mid-training 在 16K 上下文、200M token 上大约 24 小时，batch 128；post-training batch 64；TTT batch 8。post-training 和 TTT 的步数原文未给。mid-training 的 100 步是 Tab. G.4 里的设置，按 batch 128 × 16K 推算正好约 210M token，和 200M token、1 epoch 对得上。
+- **训练预算**：mid/post-training 用 8 张 L40，TTT 用 4 张 L40；mid-training 在 16K 上下文、200M token 上大约 24 小时，batch 128；post-training batch 64；TTT batch 8。post-training 和 TTT 的步数原文未给。mid-training 的 100 步是 Tab. G.4 里的设置，按 batch 128 × 16K 推算约 210M token，和 200M token、1 epoch 对得上。
 - **基线**：主表对比 SFT（同样的 NTP 微调）；附录加三个对照：SFT*（把高熵位置的 $k$ 个 token 的 CE 乘以 2）、MTP（把最后一层复制成 $k=4$ 个头，每个头预测一个 token，推理时只留一个头）、compute-matched SFT（LaCT 2,500 步、DeltaNet 1,400 步，是 ReFINE 100 步的 25×/14×）。post-training 还对比 Nested SFT。
 - **指标**：RULER 报 recall；LongBench 各子任务用官方指标（F1、ROUGE、accuracy、code similarity）；Booksum 报 NTP accuracy 和 CE loss；漂移用 Frobenius norm。分数越高越好，漂移越低越好。
 - **推理设置**：采样温度 1.0，最大 prompt 16,384，$k=5$，$c=8$，$n=1$，KL 系数 0；TTT 用 $R^{\mathrm{binary}}$、$\lambda_{\mathrm{RL}}=0.4$。最终答案的 max new tokens、beam/top-p 等解码参数原文未给。

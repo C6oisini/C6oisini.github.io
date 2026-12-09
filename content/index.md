@@ -28,8 +28,8 @@ title: ChenFan 的研究笔记
 ## 最近更新
 
 - 2026-12-09 · [[40 每日报告/汇总|AI 每日精选 · 30 篇论文 · 20 条资讯]]
-- 2026-12-09 · [[30 方法卡片/下一序列预测|下一序列预测]]
 - 2026-12-09 · [[10 论文笔记/Test-Time Training/Reinforced Fast Weights via Next-Sequence Prediction|Reinforced Fast Weights via Next-Sequence Prediction]]
+- 2026-12-09 · [[30 方法卡片/下一序列预测|下一序列预测]]
 - 2026-12-09 · [[20 基准与指标/指标|指标]]
 - 2026-12-09 · [[20 基准与指标/数据集|数据集]]
 - 2026-12-09 · [[论文精读|论文精读]]
