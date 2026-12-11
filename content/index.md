@@ -27,9 +27,10 @@ title: ChenFan 的研究笔记
 
 ## 最近更新
 
-- 2026-12-10 · [[40 每日报告/汇总|AI 每日精选 · 30 篇论文 · 20 条资讯]]
-- 2026-12-10 · [[20 基准与指标/数据集|数据集]]
+- 2026-12-11 · [[40 每日报告/汇总|AI 每日精选 · 30 篇论文 · 20 条资讯]]
+- 2026-12-10 · [[30 方法卡片/现有层权重作快权重|现有层权重作快权重]]
 - 2026-12-10 · [[10 论文笔记/Test-Time Training/In-Place Test-Time Training|In-Place Test-Time Training]]
+- 2026-12-10 · [[20 基准与指标/数据集|数据集]]
 - 2026-12-10 · [[10 论文笔记/Test-Time Training/TEMPO - Scaling Test-time Training for Large Reasoning Models|TEMPO - Scaling Test-time Training for Large Reasoning Models]]
 - 2026-12-10 · [[30 方法卡片/交替式评论家重校准|交替式评论家重校准]]
 - 2026-12-10 · [[论文精读|论文精读]]
@@ -38,7 +39,6 @@ title: ChenFan 的研究笔记
 - 2026-12-09 · [[20 基准与指标/指标|指标]]
 - 2026-12-09 · [[10 论文笔记/Test-Time Training/TTRL - Test-Time Reinforcement Learning|TTRL - Test-Time Reinforcement Learning]]
 - 2026-12-09 · [[30 方法卡片/多数投票奖励|多数投票奖励]]
-- 2026-12-09 · [[10 论文笔记/Test-Time Training/SelectTTRL|SelectTTRL]]
 
 ## 关于这个站点
 
