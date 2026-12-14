@@ -4,7 +4,7 @@ title: ChenFan 的研究笔记
 
 围绕「读论文」搭起来的公开笔记库：每天读一轮新论文，把值得跟的写成精读笔记，再把反复出现的技术点抽成方法卡片。
 
-目前收录 **38** 篇论文笔记、**74** 张方法卡片、**44** 篇每日报告、**4** 份研究提案。
+目前收录 **42** 篇论文笔记、**81** 张方法卡片、**44** 篇每日报告、**4** 份研究提案。
 
 ## 四个入口
 
@@ -24,21 +24,22 @@ title: ChenFan 的研究笔记
 - [[10 论文笔记/Test-Time Training/_索引|Test-Time Training]] · 21 篇
 - [[10 论文笔记/Weight RSI/_索引|Weight RSI]] · 1 篇
 - [[10 论文笔记/基础理论/_索引|基础理论]] · 1 篇
+- [[10 论文笔记/组会论文/_索引|组会论文]] · 0 篇
 
 ## 最近更新
 
 - 2026-12-13 · [[40 每日报告/汇总|AI 每日精选 · 30 篇论文 · 14 条资讯]]
-- 2026-12-10 · [[30 方法卡片/现有层权重作快权重|现有层权重作快权重]]
-- 2026-12-10 · [[10 论文笔记/Test-Time Training/In-Place Test-Time Training|In-Place Test-Time Training]]
-- 2026-12-10 · [[20 基准与指标/数据集|数据集]]
-- 2026-12-10 · [[10 论文笔记/Test-Time Training/TEMPO - Scaling Test-time Training for Large Reasoning Models|TEMPO - Scaling Test-time Training for Large Reasoning Models]]
-- 2026-12-10 · [[30 方法卡片/交替式评论家重校准|交替式评论家重校准]]
-- 2026-12-10 · [[论文精读|论文精读]]
-- 2026-12-09 · [[10 论文笔记/Test-Time Training/Reinforced Fast Weights via Next-Sequence Prediction|Reinforced Fast Weights via Next-Sequence Prediction]]
-- 2026-12-09 · [[30 方法卡片/下一序列预测|下一序列预测]]
-- 2026-12-09 · [[20 基准与指标/指标|指标]]
-- 2026-12-09 · [[10 论文笔记/Test-Time Training/TTRL - Test-Time Reinforcement Learning|TTRL - Test-Time Reinforcement Learning]]
-- 2026-12-09 · [[30 方法卡片/多数投票奖励|多数投票奖励]]
+- 2026-12-14 · [[10 论文笔记/组会论文/2026-12-15/AgentBaton - Efficient Model Collaboration in Agentic Tasks|AgentBaton - Efficient Model Collaboration in Agentic Tasks]]
+- 2026-12-14 · [[10 论文笔记/组会论文/2026-12-15/Not Every Step Matters - Learning Multi-Turn LLM Routers|Not Every Step Matters - Learning Multi-Turn LLM Routers]]
+- 2026-12-14 · [[30 方法卡片/3D 点流世界模型|3D 点流世界模型]]
+- 2026-12-14 · [[30 方法卡片/状态相关成本惩罚|状态相关成本惩罚]]
+- 2026-12-14 · [[10 论文笔记/组会论文/2026-12-15/Future Dynamic 3D Reconstruction - Toward 3D World Modeling with Disentangled Ego-Motion|Future Dynamic 3D Reconstruction - Toward 3D World Modeling with Disentangled Ego-Motion]]
+- 2026-12-14 · [[10 论文笔记/组会论文/2026-12-15/PointWorld - Scaling 3D World Models for In-The-Wild Robotic Manipulation|PointWorld - Scaling 3D World Models for In-The-Wild Robotic Manipulation]]
+- 2026-12-14 · [[30 方法卡片/反事实关键状态筛选|反事实关键状态筛选]]
+- 2026-12-14 · [[30 方法卡片/模型交接就绪检测|模型交接就绪检测]]
+- 2026-12-14 · [[30 方法卡片/冻结重建模型的潜空间蒸馏|冻结重建模型的潜空间蒸馏]]
+- 2026-12-14 · [[30 方法卡片/自运动解耦的潜空间预测|自运动解耦的潜空间预测]]
+- 2026-12-14 · [[30 方法卡片/运动加权不确定度回归|运动加权不确定度回归]]
 
 ## 关于这个站点
 
