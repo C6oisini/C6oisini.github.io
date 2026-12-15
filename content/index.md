@@ -28,7 +28,7 @@ title: ChenFan 的研究笔记
 
 ## 最近更新
 
-- 2026-12-13 · [[40 每日报告/汇总|AI 每日精选 · 30 篇论文 · 14 条资讯]]
+- 2026-12-15 · [[40 每日报告/汇总|AI 每日精选 · 30 篇论文 · 12 条资讯]]
 - 2026-12-14 · [[10 论文笔记/组会论文/2026-12-15/AgentBaton - Efficient Model Collaboration in Agentic Tasks|AgentBaton - Efficient Model Collaboration in Agentic Tasks]]
 - 2026-12-14 · [[10 论文笔记/组会论文/2026-12-15/Not Every Step Matters - Learning Multi-Turn LLM Routers|Not Every Step Matters - Learning Multi-Turn LLM Routers]]
 - 2026-12-14 · [[30 方法卡片/3D 点流世界模型|3D 点流世界模型]]
